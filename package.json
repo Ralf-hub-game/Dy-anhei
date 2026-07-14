@@ -1,0 +1,12 @@
+{
+  "name": "diablo-like-douyin",
+  "version": "0.1.0",
+  "description": "暗黑4风格抖音小游戏 - Cocos Creator 战斗垂直切片（几何占位原型）",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo '请在 Cocos Creator 3.x 中打开本目录运行预览'",
+    "build:douyin": "echo '通过 Cocos Creator 构建面板选择「抖音小游戏」平台导出'"
+  },
+  "author": "",
+  "license": "MIT"
+}

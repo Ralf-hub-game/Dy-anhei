@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "allowJs": true,
+    "skipLibCheck": true,
+    "lib": ["es2017", "dom"],
+    "types": ["cc"],
+    "strict": false,
+    "noImplicitAny": false,
+    "esModuleInterop": true
+  },
+  "include": ["assets/**/*"],
+  "exclude": ["node_modules", "temp", "library", "local"]
+}
