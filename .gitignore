@@ -1,2 +1,19 @@
-*.zip
+# ===== Cocos Creator 工程忽略项 =====
+# 本地生成目录（体积大、机器相关，切勿提交）
+/library/
+/local/
+/temp/
+/profiles/
+/settings/local/
+/build/
+
+# 依赖
 node_modules/
+
+# 打包产物
+*.zip
+
+# 系统/编辑器临时文件
+.DS_Store
+Thumbs.db
+*.log
